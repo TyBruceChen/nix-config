@@ -94,6 +94,7 @@
           workF = "cd ~/Documents/codes/";
           shelltree = "pstree -s -p \"$$\"";
           core-keeper-id = "sudo docker exec -it core-keeper cat /home/steam/core-keeper-dedicated/GameID.txt";
+          UCSB = "cd ~/Documents/UCSB";
         };
       })
       (lib.mkIf (hasTag tyeliTags) {
