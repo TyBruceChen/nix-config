@@ -14,7 +14,8 @@
     clippy
     rust-analyzer
     ffmpeg
-    inputs.nixpkgs-codex.legacyPackages.${pkgs.stdenv.hostPlatform.system}.codex
+    #inputs.nixpkgs-codex.legacyPackages.${pkgs.stdenv.hostPlatform.system}.codex
+    codex
     bubblewrap #codex sandbox for linux
     verilator
   ];
