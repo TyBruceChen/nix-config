@@ -129,6 +129,7 @@
           osF = "cd ~/nix-config/";
           UCSB = "cd /mnt/c/Users/ty_br/main_vscode/UCSB/";
           winF = "cd /mnt/c/Users/ty_br/";
+          winDownloads = "/mnt/c/Users/ty_br/Downloads";
         };
       })
       ];

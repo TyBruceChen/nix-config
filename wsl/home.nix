@@ -18,6 +18,8 @@
     codex
     bubblewrap #codex sandbox for linux
     verilator
+    zip
+    unzip
   ];
 
   hm.ssh-config.enable = true;
